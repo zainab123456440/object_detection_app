@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+pillow
+numpy
+python-multipart
+requests
+streamlit
