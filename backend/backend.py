@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 import io
 import base64
 
-app = FastAPI(title="Object Detection API")
+app = FastAPI(title="Object Detection API app")
 
 # Allow requests from frontend (Streamlit)
 app.add_middleware(
